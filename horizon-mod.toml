@@ -1,0 +1,8 @@
+id = "diamond_recycle"
+name = "Diamond Recycle"
+version = "0.1.0"
+description = "Smelt a diamond chestplate in a furnace or blast furnace to get a diamond back."
+authors = ["nnhu"]
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
