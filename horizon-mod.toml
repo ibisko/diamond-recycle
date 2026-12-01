@@ -1,4 +1,4 @@
-id = "diamond-recycle"
+id = "diamond_recycle"
 name = "Diamond Recycle"
 version = "0.1.0"
 description = "Smelt diamond, iron, golden, copper or netherite equipment in a furnace or blast furnace to get a diamond or an ingot back."
